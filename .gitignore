@@ -1,0 +1,11 @@
+# Arquibos temporários
+*.log
+
+# Configurações locais 
+.vscode/
+
+# Dependências 
+node_modules/
+
+# Arquivos com possíveis segredos
+.env
